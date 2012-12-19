@@ -12,7 +12,7 @@
 6. Synchronization primitives  
 7. Packets  
 8. **PTP**  
-9. **DDL** 
+9. [**DDL**](DDL) 
 10. [LR1 parser generator](LR1-parser-generator) 
 
 [Author](Author)
