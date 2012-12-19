@@ -10,8 +10,8 @@
 4. Memory management  
 5. Arrays, lists, trees  
 6. Synchronization primitives  
-7. Packets  
-8. **PTP**  
+7. [Packets](Packets)  
+8. [**PTP**](PTP)  
 9. [**DDL**](DDL) 
 10. [LR1 parser generator](LR1-parser-generator) 
 
