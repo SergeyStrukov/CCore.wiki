@@ -18,3 +18,5 @@ And now it looks like:
     Printf(Con,"--- #+10.hi; ---\n",12345);
     Printf(Con,"--- #10.hi; ---\n",-12345);
 
+**CCore** printing infrastructure is smart, flexible and powerful. It is not limited by basic types.
+It supports printing options. It is highly customizable both for printing devices and for printed types.
