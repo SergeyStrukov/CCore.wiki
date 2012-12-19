@@ -3,3 +3,14 @@
 **CCore** is implemented using C++11. It enables the full advantage of this renewed language for the embedded and real-time software development. You can also use it to build usual host applications. **CCore** is well-suited to develop a wide range of applications like servers, mathematical calculations or file-processing utilities. The number of them are supplied as supplementary tools. **CCore** is based on the comprehensive, type-rich library, well, **CCore**. That's the core part of the platform. The next part is **HCore** for host targets and **XCore** for stand-alone targets. On host targets we rely on an operating system to perform some tasks (like primary memory management, thread synchronization etc.). So a host target provides a tiny layer between **HCore** and OS system calls. But on a stand-alone target we implements these fundamental functions ourself. **XCore** is an implementation of this part for single-core CPUs.
 
 **CCore** is designed as a compliant C++11 library. There are few places where we are using non-standard language extensions. As the result, there is no restriction on the compiler optimization level, unlike other OS cores. Another advantage is the platform-independence of the code.
+
+1. **CCore**  
+2. **XCore**  
+3. Printf  
+4. Memory management  
+5. Arrays, lists, trees  
+6. Synchronization primitives  
+7. Packets  
+8. **PTP**  
+9. **DDL** 
+10. LR1 parser generator   
