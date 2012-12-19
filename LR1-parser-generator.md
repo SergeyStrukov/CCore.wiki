@@ -1,0 +1,1 @@
+**LangLR1** is a tool for generating LR1 parser state machines. It takes a language description and produces a **.ddl** file with a state machine description. You can use this description further to generate code in any suitable for your purpose form.
