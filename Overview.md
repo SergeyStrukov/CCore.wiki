@@ -15,4 +15,4 @@
 9. **DDL** 
 10. LR1 parser generator 
 
-[Author](wiki/Author)
+[Author](Author)
