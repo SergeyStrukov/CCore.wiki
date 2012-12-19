@@ -1,6 +1,6 @@
 **XCore** is a multi-task core for embedded systems. It is combined with the **CCore** library. The core is designed for single-core CPU systems. 
 
-XCore: 
+**XCore**: 
 
 1. provides a rich set of synchronization objects and a simple way to construct additional ones,    
 2. implements priority inheritance and deadlock detection for mutexes,   
