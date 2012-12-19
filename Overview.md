@@ -4,7 +4,7 @@
 
 **CCore** is designed as a compliant C++11 library. There are few places where we are using non-standard language extensions. As the result, there is no restriction on the compiler optimization level, unlike other OS cores. Another advantage is the platform-independence of the code.
 
-1. **CCore**  
+1. [**CCore**](CCore)  
 2. [**XCore**](XCore)   
 3. [Printf](Printf)  
 4. Memory management  
