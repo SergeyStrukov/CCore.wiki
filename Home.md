@@ -11,4 +11,6 @@ but it also a great platform for a usual host development.
 
 14 December 2012. Release 1.02 is ready.
 
+Release 1.03 is expected at the first half of 2013
+
 
