@@ -13,4 +13,6 @@
 7. Packets  
 8. **PTP**  
 9. **DDL** 
-10. LR1 parser generator   
+10. LR1 parser generator 
+
+[Author](wiki/Author)
