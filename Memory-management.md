@@ -24,6 +24,7 @@ Here is the basic memory function list:
      
     void MemFree(void *mem);            // mem may == 0
     
-void MemLim(ulen limit);
+    void MemLim(ulen limit);
+    
 
 
