@@ -1,1 +1,3 @@
-Multi-threaded applications are impossible without a thread execution coordination. This is achieved with help of synchronization objects. Synchronization class has a set of methods, some of them may block execution of the calling thread, until some condition is met.
+Multi-threaded applications are impossible without a thread execution coordination. This is achieved with help of synchronization objects. A synchronization class has a set of methods, some of them may block execution of the calling thread, until some condition is met.
+
+Blocking methods usually have four variants: try-variant which don't block, main variant without timeout, and timed variants with **MSec** timeout and with **TimeScope** timeout. The variant without timeout always successful (but may block indefinitely). Other variants returns the **bool** return value, which indicates if the method was successful.
