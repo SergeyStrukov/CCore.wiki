@@ -21,4 +21,62 @@ Alone with standard methods, **DynArray** has a bunch of methods to initialize a
 
 # Lists.
 
+There are several kinds of lists in C++. List can be a container (non-intrusive lists). List can also be a set of elements, where each element contains links to neighbor elements. List can be single linked or double linked, linear or circular. The linear list controller can contains pointer to the top of the list or two pointers to the first and the last elements. 
+
+**CCore** provides implementation of algorithms of intrusive lists. Intrusive lists are mandatory for many tasks, including system core tasks, because they don't require a memory allocation, they extremely efficient and can be used in such contexts where a memory allocation is impossible or not desirable. 
+Non-intrusive lists can be built atop on these algorithms. 
+
+Lists are built using links: 
+    /* struct SLink<T> */ 
+    
+    template <class T> 
+    struct SLink
+     {
+      T *next;
+      
+      template <SLink<T> T::* LinkMember>
+      struct LinearAlgo;
+    
+      template <SLink<T> T::* LinkMember>
+      struct CircularAlgo;
+     };
+    
+    /* struct DLink<T> */ 
+     
+    template <class T> 
+    struct DLink
+     {
+      T *next;
+      T *prev;
+      
+      template <DLink<T> T::* LinkMember>
+      struct LinearAlgo;
+    
+      template <DLink<T> T::* LinkMember>
+      struct CircularAlgo;
+     };
+    
+It's a very simple classes, SLink contains the next pointer for a single linked lists, DLink contains two pointers: next and prev, for a double linked lists. 
+
+To make a list you define a list node as following: 
+
+
+struct Node
+ {
+  SLink<Node> link;
+
+  ....
+ };
+
+
+Then you can use list algorithms: 
+
+
+typedef SLink<Node>::LinearAlgo<&Node::link> Algo;
+
+
+One node can include several links of different types. It allows include such node in several lists simultaneously. 
+
+
 # Trees.
+
