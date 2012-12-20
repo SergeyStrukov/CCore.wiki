@@ -1,0 +1,1 @@
+Multi-threaded applications are impossible without a thread execution coordination. This is achieved with help of synchronization objects. Synchronization class has a set of methods, some of them may block execution of the calling thread, until some condition is met.
