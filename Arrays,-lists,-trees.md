@@ -8,7 +8,7 @@ Well designed container classes are extremely important in software development.
 **SimpleArray** is another "simple array". It is applicable to (almost) any types. 
 **SimpleArray** allocates space dynamically. 
 
-**DynArray** is the "main" of Arrays. It stores elements in a memory space with some reserved memory behind. It allows extend the range of elements, if there is an extra memory. If not and the element type supports moving, then the array extension can be performed with either the memory block extension (using **MemExtend()**) or the total reallocation with moving content. You can also release the extra memory. All details of the array functionality can be customized using the second template argument, which is an **Algorithm Package** of array algorithms. You cannot change heap functions though. 
+**DynArray** is the "main" of Arrays. It stores elements in a memory space with some reserved memory behind. It allows extend the range of elements, if there is extra memory. If not and the element type supports moving, then the array extension can be performed with either the memory block extension (using **MemExtend()**) or the total reallocation with moving content. You can also release the extra memory. All details of the array functionality can be customized using the second template argument, which is an **Algorithm Package** of array algorithms. You cannot change heap functions though. 
 The only mandatory requirement on the element type is the destructor must not throw exceptions.
 Some methods, however, applies additional (natural) requirements.
 Alone with standard methods, **DynArray** has a bunch of methods to initialize and control the array content. 
