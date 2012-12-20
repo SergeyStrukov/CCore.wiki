@@ -1,3 +1,24 @@
-Arrays.
-Lists.
-Trees.
+Well designed container classes are extremely important in software development.
+**CCore** provides a rich variety of arrays, lists and trees.  
+
+# Arrays.
+
+**TempArray** is the simplest of arrays. It is applicable only to POD types. This container combines stack storage and dynamic storage to speed up the array construction/destruction for a short lengths. It is useful  if you need a temporary buffer with expected short length in the most cases.
+
+**SimpleArray** is another "simple array". It is applicable to (almost) any types. 
+**SimpleArray** allocates space dynamically. 
+
+**DynArray** is the "main" of Arrays. It stores elements in a memory space with some reserved memory behind. It allows extend the range of elements, if there is an extra memory. If not and the element type supports moving, then the array extension can be performed with either the memory block extension (using **MemExtend()**) or the total reallocation with moving content. You can also release the extra memory. All details of the array functionality can be customized using the second template argument, which is an **Algorithm Package** of array algorithms. You cannot change heap functions though. 
+The only mandatory requirement on the element type is the destructor must not throw exceptions.
+Some methods, however, applies additional (natural) requirements.
+Alone with standard methods, **DynArray** has a bunch of methods to initialize and control the array content. 
+
+**RefArray** and **AtomicRefArray** are copyable arrays with efficient copy constructors. It's required, that the element type is copyable. Multiple copies of arrays may share the same state. The state has a reference counter, which is used to end its life-time. The only difference between RefArray and AtomicRefArray is the former uses the atomic reference counting to be viable in a multithreaded environment. 
+
+RefArray has a simulated value semantic. It means that you may consider different copies of an array as independent variables, despite they may share the state. That is because RefArray provides only a constant access to elements. So far you don't violate this constantness (using the const-cast, for example), you may safely assume the each copy is different. To modify an array you have to call the method modify(). This method "unshares" the array, if necessary, and gives a non-constant access to elements. 
+
+
+
+# Lists.
+
+# Trees.
