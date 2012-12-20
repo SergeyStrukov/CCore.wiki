@@ -27,6 +27,7 @@ There are several kinds of lists in C++. List can be a container (non-intrusive 
 Non-intrusive lists can be built atop on these algorithms. 
 
 Lists are built using links:   
+
     /* struct SLink<T> */ 
     
     template <class T> 
