@@ -9,7 +9,7 @@
 3. [Printf](Printf)  
 4. [Memory management](Memory-management)  
 5. Arrays, lists, trees  
-6. Synchronization primitives  
+6. [Synchronization primitives](Synchronization-primitives)  
 7. [Packets](Packets)  
 8. [**PTP**](PTP)  
 9. [**DDL**](DDL) 
