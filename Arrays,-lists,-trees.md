@@ -26,7 +26,7 @@ There are several kinds of lists in C++. List can be a container (non-intrusive 
 **CCore** provides implementation of algorithms of intrusive lists. Intrusive lists are mandatory for many tasks, including system core tasks, because they don't require a memory allocation, they extremely efficient and can be used in such contexts where a memory allocation is impossible or not desirable. 
 Non-intrusive lists can be built atop on these algorithms. 
 
-Lists are built using links: 
+Lists are built using links:   
     /* struct SLink<T> */ 
     
     template <class T> 
