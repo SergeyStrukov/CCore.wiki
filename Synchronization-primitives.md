@@ -17,3 +17,4 @@ A releasing method often have the associated method, which returns a **Function*
 
 If several threads are blocked on a synchronization object, then they are organized in a priority queue. When one thread should be released, the most prioritized thread is picked up. The thread priority counts first, the order of putting into the queue counts last. If the priority of the released thread is higher, than the priority of the running thread, thread switch happens immediately. 
 
+Two most classical synchronization classes are **Mutex** and **Sem**. There are other not classical but highly demanded synchronization classes in **CCore**: **Event**, **MultiSem**, **MultiEvent**, **AntiSem**, **ResSem**.
