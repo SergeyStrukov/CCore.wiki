@@ -76,3 +76,11 @@ One node can include several links of different types. It allows include such no
 
 # Trees.
 
+Binary trees is an important class of data structures. Tree consists of a set of elements, each element has a unique key. Keys are comparable and form a linear ordered set. Tree has a root element and two subtrees: Lo and Hi. Elements in the Lo subtree have a lower keys than the root element has. The same way, elements in the Hi subtree have a higher keys than the root element has.
+
+Tree operations complexities are O(tree height). To be efficient, tree must have a limited height. To achieve this there are different methods. We use two most important of them: Radix Tree and Red-Black Tree. The first is applicable to the key types with the limited value range, like integral types. 
+
+Trees are useful for building maps. Map is a collection of pair: (key,value). The main purpose of map
+is the efficient search of value with the given key.
+
+**CCore** provides a variety of intrusive trees, the same way as a lists. **CCore** has four kind of tree links, each with a tree algorithms sets. 
