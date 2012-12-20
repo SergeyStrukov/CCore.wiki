@@ -1,3 +1,16 @@
 Multi-threaded applications are impossible without a thread execution coordination. This is achieved with help of synchronization objects. A synchronization class has a set of methods, some of them may block execution of the calling thread, until some condition is met.
 
 Blocking methods usually have four variants: try-variant which don't block, main variant without timeout, and timed variants with **MSec** timeout and with **TimeScope** timeout. The variant without timeout always successful (but may block indefinitely). Other variants returns the **bool** return value, which indicates if the method was successful.
+
+Releasing methods in **XCore** usually have three variants: common variant can be called only in a task context, "_int" variant can be called only in the interrupt context and "_any" variant can be called in any context.
+
+A releasing method often have the associated method, which returns a **Function** object, bound with the call of the correspondent releasing method. 
+
+   // give
+   
+   void give();
+
+   // functions
+   
+   Function<void (void)> function_give() { return FunctionOf(this,&Sem::give); }
+
