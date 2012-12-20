@@ -6,11 +6,12 @@ Releasing methods in **XCore** usually have three variants: common variant can b
 
 A releasing method often have the associated method, which returns a **Function** object, bound with the call of the correspondent releasing method. 
 
-   // give
-   
-   void give();
-
-   // functions
-   
-   Function<void (void)> function_give() { return FunctionOf(this,&Sem::give); }
+    // give
+    
+    void give();
+    
+    // functions
+       
+    Function<void (void)> function_give() { return FunctionOf(this,&Sem::give); }
+    
 
