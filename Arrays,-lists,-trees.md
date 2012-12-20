@@ -57,27 +57,22 @@ Lists are built using links:
       struct CircularAlgo;
      };
     
-It's a very simple classes, SLink contains the next pointer for a single linked lists, DLink contains two pointers: next and prev, for a double linked lists. 
+It's very simple classes, **SLink** contains the next pointer for a single linked lists, **DLink** contains two pointers: next and prev, for a double linked lists. 
 
 To make a list you define a list node as following: 
 
-
-struct Node
- {
-  SLink<Node> link;
-
-  ....
- };
-
+    struct Node
+     {
+      SLink<Node> link;
+    
+      ....
+     };
 
 Then you can use list algorithms: 
 
-
-typedef SLink<Node>::LinearAlgo<&Node::link> Algo;
-
+    typedef SLink<Node>::LinearAlgo<&Node::link> Algo;
 
 One node can include several links of different types. It allows include such node in several lists simultaneously. 
-
 
 # Trees.
 
