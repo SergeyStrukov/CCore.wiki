@@ -17,6 +17,8 @@ Alone with standard methods, **DynArray** has a bunch of methods to initialize a
 **RefArray** has a simulated value semantic. It means that you may consider different copies of an array as independent variables, despite they may share the state. That is because **RefArray** provides only a constant access to elements. So far you don't violate this constantness (using the **const-cast**, for example), you may safely assume the each copy is different. To modify an array you have to call the method **modify()**. This method "unshares" the array, if necessary, and gives a non-constant access to elements. 
 **RefArray** methods are mostly the same as **DynArray** methods. The differences are: index and range access methods gives only the constant access, and the new class-specific method **modify()** exists. 
 
+**Collector** is not an array! The purpose of this container is to be an efficient collector of elements. This container stores a sequence of elements in a list of arrays. So appending and extending operations are the most efficient. At desired moment you can copy or move this sequence into true array. Or you can "flat" the **Collector** itself. 
+
 # Lists.
 
 # Trees.
