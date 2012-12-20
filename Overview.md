@@ -7,7 +7,7 @@
 1. [**CCore**](CCore)  
 2. [**XCore**](XCore)   
 3. [Printf](Printf)  
-4. Memory management  
+4. [Memory management](Memory-management)  
 5. Arrays, lists, trees  
 6. Synchronization primitives  
 7. [Packets](Packets)  
