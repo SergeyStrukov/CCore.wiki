@@ -15,4 +15,6 @@
 9. [**DDL**](DDL) 
 10. [LR1 parser generator](LR1-parser-generator) 
 
+Much more information can be found in the HTML documentation, included in the project.
+
 [Author](Author)
