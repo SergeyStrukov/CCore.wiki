@@ -8,7 +8,8 @@ with greater attention to details of implementation, efficiency, robustness and 
 
 Another important **CCore** mission: it opens the power of C++11 to the system development. It also
 eliminates borders between system and application development, bringing methods, custom to system
-development, to the application level and back. 
+development, to the application level and back. It also provides a great support for the network and
+distributed development.
 
 **CCore** introduces number of new technologies, including  
 1. **PTP** -- new network protocol, and descendants,   
