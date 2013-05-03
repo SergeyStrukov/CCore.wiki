@@ -21,6 +21,8 @@ distributed development.
 
 27 January 2013. [Release 1.03 is ready] (wiki/Release-1.03).
 
-Release 1.04 is expected at the first half of 2013
+3 May 2013. [Release 1.04 is ready] (wiki/Release-1.04).
+
+Release 1.05 is expected by the end of the year.
 
 
