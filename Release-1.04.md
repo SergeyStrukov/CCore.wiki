@@ -37,7 +37,7 @@ tool **DDLTypeSet**
 3. Extra base algorithms and support for reverse ranges are added.  
 **CCore/inc/algon/BaseRangeAlgo.h**
 
-4. Reverse range Sort()-s are added.  
+4. Reverse range **Sort()**-s are added.  
 **CCore/inc/Sort.h**
 
 5. **RangeCmpBy()** is added.  
