@@ -22,7 +22,7 @@
 7. Polymorph pointer.  
 **CCore/inc/AnyPtr.h**
 
-8. Typed DDL data mapping.
+8. Typed DDL data mapping.  
 **CCore/inc/ddl/DDLTypedMap.h**  
 tool **DDLTypeSet**
 
