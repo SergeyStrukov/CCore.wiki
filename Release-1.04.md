@@ -10,7 +10,7 @@
 **CCore/inc/Optional.h**
 
 4. Signal and multi-signal framework for signal-driven programming.  
-**CCore/inc/Signal.h**
+**CCore/inc/Signal.h**  
 **CCore/inc/MultiSignal.h**
 
 5. Universal "message-queue" framework.  
