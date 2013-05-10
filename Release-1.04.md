@@ -31,7 +31,7 @@ tool **DDLTypeSet**
 1. **IndexOf** to pick the index of the type from the type list is added.  
 **CCore/inc/gadget/Meta.h**
 
-2. Simple helper **NoThrowFlagsBase** is added.
+2. Simple helper **NoThrowFlagsBase** is added.  
 **CCore/inc/ArrayAlgo.h**
 
 3. Extra base algorithms and support for reverse ranges are added.  
