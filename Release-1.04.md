@@ -1,6 +1,6 @@
 # New features.
 
-1. Algorithms for iterating over unique elements and ranges of unique elements are added.  
+1. Algorithms for iteration over unique elements and ranges of unique elements are added.  
 **CCore/inc/algon/SortUnique.h**
 
 2. Helpers for creation and destruction objects with custom memory allocators are added.  
