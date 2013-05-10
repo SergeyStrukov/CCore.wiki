@@ -1,4 +1,4 @@
-# New features.
+## New features.
 
 1. Algorithms for iteration over unique elements and ranges of unique elements are added.  
 **CCore/inc/algon/SortUnique.h**
@@ -22,6 +22,6 @@
 7. Polymorph pointer.  
 **CCore/inc/AnyPtr.h**
 
-# Incremental updates.
+## Incremental updates.
 
 1. 
