@@ -43,4 +43,9 @@ tool **DDLTypeSet**
 5. **RangeCmpBy()** is added.  
 **CCore/inc/Cmp.h**
 
+6. DDLEngines are updated, processing pretext is added.  
+**CCore/inc/ddl/***
+
+7. **LangLR1** and **ParserGen** tools are updated. Generated file structure is changed.
+Structure definitions are moved out, finals are added explicitly.
 
