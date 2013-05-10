@@ -16,7 +16,7 @@
 5. Universal "message-queue" framework.  
 **CCore/inc/DeferCall.h**
 
-6. Object collection with GC.   
+6. Object collection with Garbage Collector.   
 **CCore/inc/ObjectDomain.h**
 
 7. Polymorph pointer.  
