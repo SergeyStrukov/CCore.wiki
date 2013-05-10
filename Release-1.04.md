@@ -49,3 +49,6 @@ tool **DDLTypeSet**
 7. **LangLR1** and **ParserGen** tools are updated. Generated file structure is changed.
 Structure definitions are moved out, finals are added explicitly.
 
+8. More improvement and documentation additions.
+ 
+
