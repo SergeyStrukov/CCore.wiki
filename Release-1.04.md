@@ -16,11 +16,11 @@
 5. Universal "message-queue" framework.  
 **CCore/inc/DeferCall.h**
 
-6.
-CCore/inc/ObjectDomain.h
+6. Object collection with GC.   
+**CCore/inc/ObjectDomain.h**
 
-7.
-CCore/inc/AnyPtr.h
+7. Polymorph pointer.  
+**CCore/inc/AnyPtr.h**
 
 # Incremental updates.
 
