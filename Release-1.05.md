@@ -10,5 +10,5 @@ Two major new features are added.
 
 1. Support for Intel RNG on both **WIN32** and **LIN64** targets.  
 
-2.**GetPunctChars()**, **CharIsPunct()** and **CharIsSpaceOrPunct()** are added.
+2. **GetPunctChars()**, **CharIsPunct()** and **CharIsSpaceOrPunct()** are added.  
   **CCore/inc/CharProp.h** 
