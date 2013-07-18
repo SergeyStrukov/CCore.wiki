@@ -23,6 +23,8 @@ distributed development.
 
 3 May 2013. [Release 1.04 is ready] (wiki/Release-1.04).
 
-Release 1.05 is expected soon. The new target for 64-bit Linux will be included.
+19 July 2013. [Release 1.05 is ready] (wiki/Release-1.05)
+
+Release 1.06 is under development.
 
 
