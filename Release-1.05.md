@@ -16,10 +16,10 @@ Two major new features are added.
 3. **LenAdd()** with many arguments is added.  
   **CCore/inc/gadget/Len.h**  
 
-4. **hasPrefix()** and **hasSuffix()** methods of **PtrLen<T>** are added.  
+4. **hasPrefix()** and **hasSuffix()** methods of **PtrLen\<T\>** are added.  
   **CCore/inc/gadget/PtrLen.h**
 
-5. **UnRef<T>** and **UnConst<T>** are added.  
+5. **UnRef\<T\>** and **UnConst\<T\>** are added.  
   **CCore/inc/gadget/Meta.h**  
 
 6.
