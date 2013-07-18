@@ -22,4 +22,13 @@ Two major new features are added.
 5. **UnRef\<T\>** and **UnConst\<T\>** are added.  
   **CCore/inc/gadget/Meta.h**  
 
-6.
+6. **PrintOutAdapter\<const ConType\>** is added.  
+  **CCore/inc/print/PrintCon.h**  
+
+7. **PrintOutAdapter\<const NoPrintType\>** is added.  
+  **CCore/inc/printf/PrintBase.h**  
+
+8. Class **SafeBuf** is moved from the **PrintFile.h** to the own header.  
+  **CCore/inc/SafeBuf.h**
+
+9. Some minor fixes and documentation improvements.
