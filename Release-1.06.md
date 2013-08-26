@@ -1,0 +1,1 @@
+The major new feature in this release is a new target -- **WIN64**.
