@@ -7,4 +7,9 @@ is based on **cygwin64**.
 
 ### Minor updates.
 
-1. **AnyPtr** is improved.
+1. **AnyPtr** is improved. **AnyPtr_const::operator +** is fixed. Methods **hasType()**, **castPtr()**,
+ **applyFor()** and **print()** are added.
+  **CCore/inc/AnyPtr.h**
+
+2. **ElementPool** methods **cat()** and **shrink_extra()** are added. **MemPool** method **shrink_extra()** is added.
+  **CCore/inc/ElementPool.h**
