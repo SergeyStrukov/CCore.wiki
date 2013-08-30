@@ -27,6 +27,6 @@ distributed development.
 
 30 August 2013. [Release 1.06 is ready] (wiki/Release-1.06)  
 
-[Release 1.07] (wiki/Release-1.07) is under development.
+[Release 1.07] (wiki/Release-1.07-is-under-development) is under development.
 
 
