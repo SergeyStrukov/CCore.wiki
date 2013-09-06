@@ -17,6 +17,8 @@ distributed development.
 3. **Packets** -- system-level infrastructure for mass asynchronous request processing,    
 4. [and much more...](wiki/Overview).  
 
+You can find more information inside the project tree. The root contains the file **index.html**, which is the root of the extensive **html** documentation, supplied with the project. The first two sections: **Introduction** and **Installation**, should be red to start working with **CCore**.
+
 14 December 2012. Release 1.02 is ready.
 
 27 January 2013. [Release 1.03 is ready] (wiki/Release-1.03).
