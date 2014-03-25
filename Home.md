@@ -31,6 +31,6 @@ You can find more information inside the project tree. The root contains the fil
 
 28 February 2014. [Release 1.07 is ready] (wiki/Release-1.07)
 
-[Release 1.08] (Release-1.08-is-under-development) is under development.
+[Release 1.08 is under development] (Release-1.08-is-under-development)
 
 
